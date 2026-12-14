@@ -1,5 +1,4 @@
-# Online-Shopping-Assistant-RAGAS
-Built an Online Shopping Assistant using Retrieval-Augmented Generation (RAG), LangChain, Ollama, and ChromaDB, with RAGAS evaluation to measure answer quality, faithfulness, and retrieval performance.
+
 # 🛒 Online Shopping Assistant using RAG and RAGAS
 
 An AI-powered Online Shopping Assistant built using **Retrieval-Augmented Generation (RAG)** to answer product-related questions using product documents.
